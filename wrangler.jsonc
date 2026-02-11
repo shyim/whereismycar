@@ -1,0 +1,25 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "whereismycar",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-02-05",
+	"observability": {
+		"enabled": true
+	},
+	"workers_dev": false,
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"routes": [
+		{
+			"pattern": "whereis.shyim.de",
+			"custom_domain": true
+		}
+	],
+	"hyperdrive": [
+		{
+			"binding": "DB",
+			"id": "0f7bc88861424be683189808f2bbce18"
+		}
+	]
+}

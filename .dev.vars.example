@@ -1,0 +1,2 @@
+PASSWORD=changeme
+HMAC_SECRET=some-random-secret
